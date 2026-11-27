@@ -41,9 +41,3 @@ Powerlifter — and I build my own software for it. Linux enthusiast with receip
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
 ![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat&logo=podman&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## How I work
-
-- **Requirements before code.** Spec and domain model before feature code; with two viable options I name the tradeoff, pick one and commit — and I'd rather be grilled upfront than agreed with politely after.
-- **Simplest thing that works.** No speculative features, no abstractions until they've earned their keep; comments only for non-obvious whys, names carry the whats.
-- **Curiosity-driven.** I take things apart — kernels, tools, my own workflow — and I ask why even when it already works.
